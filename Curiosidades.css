@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background: linear-gradient(180deg,#1b0b0b,#3a0f0f);
+font-family:"Roboto Condensed", sans-serif;
+color:#f5f5f5;
+
+width:100vw;
+min-height:100vh;
+
+display:flex;
+flex-direction:column;
+}
+
+
+.Curiosidades{
+margin-top:140px;
+padding:40px;
+
+display:grid;
+gap:25px;
+}
+
+
+.Curiosidades p{
+background:#2a0f0f;
+padding:25px;
+border-radius:12px;
+box-shadow:0 0 15px rgba(0,0,0,0.5);
+line-height:1.6;
+}
+

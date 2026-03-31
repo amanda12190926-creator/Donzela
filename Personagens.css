@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(180deg, #1b0b0b, #3a0f0f);
+    color: #f5f5f5;
+    font-family: "Roboto Condensed", sans-serif;
+    width: 100vw;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+#Personagens{
+    padding: 40px;
+}
+
+.container-personagens{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.personagem{
+    background-color: #2a0f0f;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.square{
+    height: 200px;
+    width: 200px;
+    border: 3px solid #ffffff;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 15px auto;
+}
+
+.personagemimg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+h2{
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+h3{
+    margin-bottom: 10px;
+}
+
+
+p{
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
